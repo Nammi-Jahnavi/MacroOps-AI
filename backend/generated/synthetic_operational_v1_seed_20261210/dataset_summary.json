@@ -1,0 +1,54 @@
+{
+  "as_of_utc": "2026-12-10T00:00:00Z",
+  "database_accessed": false,
+  "database_writes_performed": false,
+  "dataset_name": "MacroOps synthetic operational dataset",
+  "dataset_version": "synthetic-operational-v1",
+  "feature_field_provenance": {
+    "simulated_estimated_distance_km": "Simulated route estimate; not a real address, route, or measurement.",
+    "simulated_hour_of_day": "Derived from the generated prediction timestamp.",
+    "simulated_inventory_available_units": "Simulated inventory state reconstructed from synthetic stock events.",
+    "simulated_inventory_reserved_units": "Simulated inventory reservations as of the prediction timestamp.",
+    "simulated_inventory_stockout_products": "Count of synthetic product lines that required simulated replenishment.",
+    "simulated_item_count": "Derived from generated order-item rows.",
+    "simulated_order_age_hours": "Derived from generated order and prediction timestamps.",
+    "simulated_pack_duration_minutes": "Derived from generated pack-task timestamps completed at prediction.",
+    "simulated_partner_availability": "Simulated partner state at candidate selection; not observed history.",
+    "simulated_pick_duration_minutes": "Derived from generated pick-task timestamps completed before prediction.",
+    "simulated_promised_lead_hours": "Derived from the generated promise timestamp, known at prediction time.",
+    "simulated_total_units": "Derived from generated order-item quantities.",
+    "simulated_warehouse_open_orders": "Synthetic orders created but not yet pack-complete at prediction time.",
+    "simulated_weekday": "Derived from the generated prediction timestamp."
+  },
+  "feature_snapshots_without_label": 33,
+  "model_training_performed": false,
+  "record_counts": {
+    "deliveries": 5000,
+    "delivery_partners": 25,
+    "exceptions": 499,
+    "feature_snapshots": 4990,
+    "inventory": 500,
+    "order_items": 14649,
+    "orders": 5000,
+    "pick_pack_tasks": 10000,
+    "products": 100,
+    "sla_labels": 5000,
+    "warehouses": 5
+  },
+  "seed": 20261210,
+  "sla_label_distribution": {
+    "breach_rate": 0.273956,
+    "breached": 1358,
+    "censored": 43,
+    "labeled_total": 4957,
+    "on_time": 3599
+  },
+  "synthetic_only": true,
+  "training_ready_label_distribution": {
+    "breach_rate": 0.273956,
+    "breached": 1358,
+    "labeled_total": 4957,
+    "on_time": 3599
+  },
+  "window_start_utc": "2025-06-10T00:00:00Z"
+}

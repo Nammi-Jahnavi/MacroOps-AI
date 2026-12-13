@@ -1,0 +1,166 @@
+{
+  "chronological_ranges": {
+    "test": {
+      "first_prediction_at": "2026-10-18T04:16:31+00:00",
+      "last_prediction_at": "2026-12-08T16:29:34+00:00"
+    },
+    "train": {
+      "first_prediction_at": "2025-06-10T07:59:22+00:00",
+      "last_prediction_at": "2026-07-21T15:59:29+00:00"
+    },
+    "validation": {
+      "first_prediction_at": "2026-07-21T18:43:31+00:00",
+      "last_prediction_at": "2026-10-18T03:55:54+00:00"
+    }
+  },
+  "dataset": "synthetic_operational_v1_seed_20261210",
+  "excluded_model_columns": [
+    "delivered_at",
+    "delivery_status",
+    "delivery_status_at_cutoff",
+    "exception_status",
+    "label_reason",
+    "label_status",
+    "order_id",
+    "prediction_at",
+    "resolved_at",
+    "simulated_candidate_partner_id",
+    "simulated_estimated_distance_km",
+    "simulated_inventory_available_units",
+    "simulated_inventory_reserved_units",
+    "simulated_inventory_stockout_products",
+    "simulated_partner_availability",
+    "simulated_warehouse_open_orders",
+    "target_sla_breach",
+    "warehouse_id"
+  ],
+  "experiment_name": "synthetic_sla_risk_v1",
+  "feature_count": 8,
+  "feature_names": [
+    "simulated_order_age_hours",
+    "simulated_promised_lead_hours",
+    "simulated_item_count",
+    "simulated_total_units",
+    "simulated_pick_duration_minutes",
+    "simulated_pack_duration_minutes",
+    "simulated_hour_of_day",
+    "simulated_weekday"
+  ],
+  "model_artifact": "selected_model.joblib",
+  "model_configurations": {
+    "gradient_boosted_tree": {
+      "estimator": "GradientBoostingClassifier",
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 100,
+      "sample_weight": "balanced"
+    },
+    "logistic_regression": {
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "scaling": "StandardScaler"
+    }
+  },
+  "model_selection": {
+    "criterion": "validation F1 at fixed threshold 0.5",
+    "selected_model": "logistic_regression",
+    "test_set_used_for_selection": false,
+    "validation_metrics": {
+      "gradient_boosted_tree": {
+        "accuracy": 0.8118279569892473,
+        "average_precision": 0.882113311962702,
+        "confusion_matrix_labels_0_1": [
+          [
+            389,
+            136
+          ],
+          [
+            4,
+            215
+          ]
+        ],
+        "decision_threshold": 0.5,
+        "f1": 0.7543859649122807,
+        "precision": 0.6125356125356125,
+        "recall": 0.9817351598173516,
+        "roc_auc": 0.9470363122417916
+      },
+      "logistic_regression": {
+        "accuracy": 0.8266129032258065,
+        "average_precision": 0.9004456333249109,
+        "confusion_matrix_labels_0_1": [
+          [
+            402,
+            123
+          ],
+          [
+            6,
+            213
+          ]
+        ],
+        "decision_threshold": 0.5,
+        "f1": 0.7675675675675676,
+        "precision": 0.6339285714285714,
+        "recall": 0.9726027397260274,
+        "roc_auc": 0.9493107197216786
+      }
+    }
+  },
+  "notes": [
+    "Only the eight explicitly listed initial features were supplied to the models.",
+    "Validation F1 selected the model; the test set was used once for final evaluation.",
+    "The selected model was refit on train plus validation before test evaluation.",
+    "Metrics describe a synthetic experiment and are not production evidence."
+  ],
+  "output_dir": "D:\\MacroOps-AI\\backend\\ml\\experiments\\sla_risk_synthetic_v1_seed_20261210",
+  "prediction_point": "pack_completion",
+  "rows": {
+    "final_fit_rows_train_plus_validation": 4213,
+    "test": 744,
+    "test_target_distribution": {
+      "breached": 216,
+      "on_time": 528
+    },
+    "total_labeled_joined": 4957,
+    "train": 3469,
+    "train_target_distribution": {
+      "breached": 923,
+      "on_time": 2546
+    },
+    "validation": 744,
+    "validation_target_distribution": {
+      "breached": 219,
+      "on_time": 525
+    }
+  },
+  "scikit_learn_version": "1.10.0",
+  "seed": 20261210,
+  "source_sha256": {
+    "feature_snapshots.csv": "ee7fe6db0e088bda7fd213d1d7b1c137ecd9e8612b1e9a0afa61fc26646081e9",
+    "sla_labels.csv": "827d7640d16370dd352ac121e420e11fd38835fe1a42239a8ec55375d4eece14"
+  },
+  "synthetic_only": true,
+  "test_evaluation": {
+    "evaluated_model": "logistic_regression",
+    "metrics": {
+      "accuracy": 0.8440860215053764,
+      "average_precision": 0.9215917585831046,
+      "confusion_matrix_labels_0_1": [
+        [
+          417,
+          111
+        ],
+        [
+          5,
+          211
+        ]
+      ],
+      "decision_threshold": 0.5,
+      "f1": 0.7843866171003717,
+      "precision": 0.65527950310559,
+      "recall": 0.9768518518518519,
+      "roc_auc": 0.9605867704826038
+    }
+  },
+  "threshold_policy": "Fixed at 0.5; no threshold tuning was performed."
+}

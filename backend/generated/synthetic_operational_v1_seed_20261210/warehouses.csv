@@ -1,0 +1,6 @@
+﻿id,warehouse_code,name,city,created_at
+01831021-d121-5e49-920c-c81ef31ef100,SYN-WH-001,North Hub,Delhi,2025-05-11T00:00:00Z
+4d75f72a-6df5-540a-9d4e-e136c9dc53ec,SYN-WH-002,West Hub,Mumbai,2025-05-11T00:00:00Z
+3d2db014-ecab-5121-8b07-d66a8f115790,SYN-WH-003,South Hub,Bengaluru,2025-05-11T00:00:00Z
+cc4923d7-a830-5e52-8a3f-40e68710f2ac,SYN-WH-004,East Hub,Kolkata,2025-05-11T00:00:00Z
+4e95e68b-5d77-551e-b532-b67981e8c8d7,SYN-WH-005,Central Hub,Hyderabad,2025-05-11T00:00:00Z

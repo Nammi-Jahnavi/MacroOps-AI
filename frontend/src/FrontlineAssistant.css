@@ -1,0 +1,265 @@
+.frontline-page {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.frontline-context-card,
+.frontline-chat-card {
+  border: 1px solid #e8eeea;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.frontline-context-card {
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.frontline-context-heading h2 {
+  margin: 5px 0 0;
+  color: #35473d;
+  font-size: 14px;
+}
+
+.frontline-context-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.frontline-language-selector {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #718078;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.frontline-language-selector select {
+  min-height: 36px;
+  padding: 0 8px;
+  border: 1px solid #e1e9e4;
+  border-radius: 8px;
+  background: #fff;
+  color: #526b5c;
+  font-size: 11px;
+}
+
+.frontline-context-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.frontline-context-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #718078;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.frontline-context-grid input,
+.frontline-composer textarea {
+  border: 1px solid #e1e8e3;
+  border-radius: 8px;
+  background: #fff;
+  color: #35473d;
+  font: inherit;
+}
+
+.frontline-context-grid input {
+  padding: 9px 10px;
+  font-size: 11px;
+}
+
+.frontline-chat-card {
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.frontline-empty-state {
+  padding: 32px 22px;
+  text-align: center;
+}
+
+.frontline-empty-state h2 {
+  margin: 7px 0 18px;
+  color: #35473d;
+  font-size: 18px;
+}
+
+.frontline-example-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.frontline-example-list button {
+  min-height: 72px;
+  padding: 12px;
+  border: 1px solid #e8eeea;
+  border-radius: 9px;
+  background: #f8faf8;
+  color: #60746a;
+  font-size: 11px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.frontline-loading {
+  padding: 28px 22px;
+  color: #718078;
+  font-size: 12px;
+  text-align: center;
+}
+
+.frontline-response {
+  padding: 20px 22px 8px;
+}
+
+.frontline-response-section {
+  margin-bottom: 16px;
+}
+
+.frontline-response-section h3,
+.frontline-sop-notice strong {
+  margin: 0 0 7px;
+  color: #35473d;
+  font-size: 12px;
+}
+
+.frontline-response-section p,
+.frontline-response-section li,
+.frontline-sop-notice p {
+  color: #68786e;
+  font-size: 11px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.frontline-response-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.frontline-sop-notice {
+  margin: 8px 0 16px;
+  padding: 12px 14px;
+  border: 1px solid #e4e9e6;
+  border-radius: 8px;
+  background: #f8faf8;
+}
+
+.frontline-sop-notice p {
+  margin: 4px 0;
+}
+
+.frontline-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid #edf0ee;
+}
+
+.frontline-composer textarea {
+  flex: 1;
+  resize: vertical;
+  padding: 10px 12px;
+  font-size: 12px;
+}
+
+.frontline-composer button {
+  min-width: 82px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #537c68;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.frontline-composer button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.frontline-composer-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.frontline-mic-button,
+.frontline-voice-response-button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #e1e8e3;
+  border-radius: 8px;
+  background: #fff;
+  color: #60746a;
+  cursor: pointer;
+}
+
+.frontline-mic-button {
+  width: 38px;
+  padding: 0;
+}
+
+.frontline-mic-button.listening {
+  border-color: #bd6d6d;
+  background: #fff5f5;
+  color: #9d5151;
+}
+
+.frontline-mic-button:disabled,
+.frontline-voice-response-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.frontline-voice-response-button {
+  margin: 0 0 14px;
+  padding: 7px 10px;
+  font-size: 10px;
+}
+
+.frontline-voice-status,
+.frontline-voice-error,
+.frontline-voice-privacy {
+  margin: 0;
+  padding: 0 14px 10px;
+  color: #718078;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.frontline-voice-status {
+  color: #52705f;
+}
+
+.frontline-voice-error {
+  color: #9d5151;
+}
+
+.frontline-voice-privacy {
+  color: #9aa69f;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .frontline-context-grid,
+  .frontline-example-list {
+    grid-template-columns: 1fr;
+  }
+}

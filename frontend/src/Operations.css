@@ -1,0 +1,192 @@
+.operations-control-page {
+  max-width: 1280px;
+}
+
+.operations-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.operations-page-heading .page-title {
+  margin-bottom: 20px;
+}
+
+.operations-page-heading > .refresh-button {
+  margin-top: 20px;
+}
+
+.operations-section {
+  padding: 19px 21px;
+  margin-bottom: 18px;
+  border: 1px solid #e8eeea;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.operations-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.operations-section-heading h2 {
+  margin: 6px 0 0;
+  color: #35473d;
+  font-size: 15px;
+}
+
+.operations-total {
+  color: #7e8e84;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.order-pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 10px;
+}
+
+.pipeline-status-card,
+.task-workload-cards article {
+  min-height: 82px;
+  padding: 14px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #edf0ee;
+  border-radius: 9px;
+  background: #fbfcfb;
+}
+
+.pipeline-status-card span,
+.task-workload-cards span {
+  color: #78877e;
+  font-size: 10px;
+}
+
+.pipeline-status-card strong,
+.task-workload-cards strong {
+  color: #304239;
+  font-family: 'Manrope', sans-serif;
+  font-size: 22px;
+}
+
+.task-workload-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.operations-table-scroll {
+  margin-top: 8px;
+}
+
+.operations-subvalue {
+  display: block;
+  margin-top: 4px;
+  color: #98a49d;
+  font-size: 9px;
+}
+
+.operations-two-column {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.6fr);
+  gap: 16px;
+}
+
+.operations-context {
+  margin: -4px 0 12px;
+  color: #829088;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.warehouse-queue-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.warehouse-queue-list li {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #eff2f0;
+}
+
+.warehouse-queue-list li > span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.warehouse-queue-list strong {
+  color: #405349;
+  font-size: 10px;
+}
+
+.warehouse-queue-list small {
+  color: #98a49d;
+  font-size: 9px;
+}
+
+.warehouse-queue-list b {
+  color: #304239;
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+}
+
+.operations-empty {
+  margin: 0;
+  padding: 14px 0 3px;
+  color: #91a096;
+  font-size: 11px;
+}
+
+.operations-data-note {
+  padding: 15px 18px;
+  margin: 2px 0 20px;
+  border: 1px solid #e8ede9;
+  border-radius: 9px;
+  background: #f8faf8;
+  color: #718078;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.operations-data-note ul {
+  margin: 7px 0;
+  padding-left: 18px;
+}
+
+.operations-data-note small {
+  color: #98a49d;
+}
+
+@media (max-width: 850px) {
+  .operations-two-column {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .operations-section {
+    padding: 15px;
+  }
+
+  .operations-page-heading {
+    align-items: flex-start;
+  }
+
+  .task-workload-cards {
+    grid-template-columns: 1fr;
+  }
+}
