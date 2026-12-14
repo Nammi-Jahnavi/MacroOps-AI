@@ -89,9 +89,9 @@ Copy-Item .env.example .env
 Safe placeholders:
 
 ```dotenv
-DATABASE_URL=postgresql+psycopg://USER:PASSWORD@localhost:5432/macroops_backend
-GEMINI_API_KEY=replace_with_your_gemini_api_key
-WRITE_API_TOKEN=
+DATABASE_URL=postgresql+psycopg://USER:244466666@localhost:5432/macroops_backend
+GEMINI_API_KEY=1234567890ABCDEFGHIGKLMNOPQRSTUVWXYZ
+
 ```
 
 Never commit `.env` or expose real credentials.
